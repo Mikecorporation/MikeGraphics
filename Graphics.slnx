@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="MikeGraphics/MikeGraphics.csproj" />
+  <Project Path="MikeGraphicsTest/MikeGraphicsTest.csproj" />
+</Solution>
